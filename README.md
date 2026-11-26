@@ -14,4 +14,4 @@
 
 I’m **MATTRAX**. I build responsive websites **PHP, JS, CSS** with GSAP + Wordpress... , and develop desktop apps and utilities in **Rust, C#, and Python**.
 
-I also create VR content and have made promotional videos for **Another Axiom**. I use **Premiere Pro** and **After Effects** for my editing, and **Blender** & **Unity/UnReal** for 3D, animation, and visual effects.
+I also create VR content and have made promotional videos for **Another Axiom**. I use **Premiere Pro** and **After Effects** for my editing, and **Blender** & **Unity/UnReal** for 3D, animation, and visual effects and lua scripts.
